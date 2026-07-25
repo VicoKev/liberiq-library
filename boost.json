@@ -1,0 +1,13 @@
+{
+    "agents": [
+        "claude_code",
+        "copilot"
+    ],
+    "guidelines": true,
+    "skills": [
+        "laravel-best-practices",
+        "livewire-development",
+        "pest-testing",
+        "tailwindcss-development"
+    ]
+}
