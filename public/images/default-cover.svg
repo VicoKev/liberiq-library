@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" role="img" aria-label="Couverture non disponible">
+    <defs>
+        <linearGradient id="cover-bg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#4f46e5" />
+            <stop offset="55%" stop-color="#6d4fc9" />
+            <stop offset="100%" stop-color="#8a4a8f" />
+        </linearGradient>
+    </defs>
+    <rect width="400" height="600" fill="url(#cover-bg)" />
+    <g transform="translate(200 270)" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" opacity="0.85">
+        <path d="M-70 -40 C-70 -52 -60 -60 -46 -60 L-6 -60 C0 -60 0 -55 0 -50 L0 55 C0 60 -4 62 -8 60 C-24 52 -48 48 -70 55 Z" />
+        <path d="M70 -40 C70 -52 60 -60 46 -60 L6 -60 C0 -60 0 -55 0 -50 L0 55 C0 60 4 62 8 60 C24 52 48 48 70 55 Z" />
+    </g>
+    <text x="200" y="380" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="20" fill="#ffffff" opacity="0.7">
+        Aucune couverture
+    </text>
+</svg>
